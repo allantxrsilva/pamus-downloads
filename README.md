@@ -18,4 +18,4 @@ O programa é grátis. Os recursos extras podem ser experimentados por 30 dias.
 
 ## Créditos dos timbres
 
-Timbres gravados do FreePats (domínio público, CC0); piano de cauda YDP (Zenph Studios, CC BY 3.0); bateria gravada por Lars Muldjord (CC BY 4.0). A lista completa de licenças fica dentro do programa, em Ajuda > Sobre.
+Timbres gravados do FreePats (domínio público, CC0); piano de cauda YDP (Zenph Studios, CC BY 3.0); bateria gravada por Lars Muldjord (CC BY 4.0). A lista completa de licenças fica dentro do programa, em Ajuda > Sobre o PAMus.
