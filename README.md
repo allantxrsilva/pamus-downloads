@@ -4,17 +4,13 @@ O PAMus junta num programa só: editor de partitura, arranjador, gravação (DAW
 
 ## Baixar
 
-**[Baixar o PAMus para Windows](https://github.com/allantxrsilva/pamus-downloads/releases/latest/download/PAMus-Instalador.exe)** (Windows 10 ou 11, 64 bits)
+O download para Windows está fechado por enquanto. Ele volta quando a venda dos recursos extras abrir.
+
+No Android, o PAMus está em teste na Google Play. Veja como entrar: https://pamus-app.web.app/baixar.html
+
+Os manuais em PDF estão na [versão mais recente](https://github.com/allantxrsilva/pamus-downloads/releases/latest).
 
 Site: https://pamus-app.web.app
-
-## Instalar
-
-1. Abra o arquivo baixado, **PAMus-Instalador.exe**.
-2. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem assinatura digital.
-3. Siga os passos do instalador.
-
-O programa é grátis. Os recursos extras podem ser experimentados por 30 dias.
 
 ## Créditos dos timbres
 
